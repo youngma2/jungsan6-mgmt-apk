@@ -1,9 +1,9 @@
 {
- "versionCode": 10,
- "versionName": "0.94",
- "size": 878979,
+ "versionCode": 11,
+ "versionName": "0.95",
+ "size": 1309377,
  "file": "jungsan6_mgmt_v3.apk",
  "url": "https://raw.githubusercontent.com/youngma2/jungsan6-mgmt-apk/main/jungsan6_mgmt_v3.apk",
- "date": "2026-12-19",
- "notes": "v0.94 — 계량기 사진 회색 추천값(노란 틀, 확인 후 입력), 백업 폴더: 덮어쓰지 않고 매번 날짜 붙은 새 파일(최근 100개 보관)"
+ "date": "2026-12-20",
+ "notes": "v0.95 — 0 칸 바로 덮어쓰기, 수도 전월 지침 고정, 기본 미수금 고치기, 계량기 사진 자르기 박스·회전·날짜·상호로 호실 고르기, 사진 안 온 호실 평균 추정, 우리은행 거래내역 PDF 입금 대조"
 }
