@@ -1,9 +1,9 @@
 {
- "versionCode": 12,
- "versionName": "0.96",
+ "versionCode": 13,
+ "versionName": "0.97",
  "size": 1325761,
  "file": "jungsan6_mgmt_v3.apk",
  "url": "https://raw.githubusercontent.com/youngma2/jungsan6-mgmt-apk/main/jungsan6_mgmt_v3.apk",
  "date": "2026-12-21",
- "notes": "v0.96 — 창 두 개 덮어쓰기 막기·앱 안 자동 보관본, 자동 백업 기본 켜기·짧은 파일 이름, 확인 완료 유지, 은행 PDF 통장 내역 지난달 기준 대조, 계량기 사진 그 달 저장·90° 돌리기, 내역서 두 손가락 확대·A4 인쇄, 저장 위치 고르기"
+ "notes": "v0.97 — 통장 사본 크게 보기 선명하게(원본·2000px), 백업 위치 내 기기/OneDrive/구글 드라이브(폴더 자동), 공유로 받으면 넣을 곳 고르기, A4 내역서 배치"
 }
