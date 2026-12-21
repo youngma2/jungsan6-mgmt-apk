@@ -1,9 +1,9 @@
 {
- "versionCode": 13,
- "versionName": "0.97",
+ "versionCode": 14,
+ "versionName": "0.98",
  "size": 1325761,
  "file": "jungsan6_mgmt_v3.apk",
  "url": "https://raw.githubusercontent.com/youngma2/jungsan6-mgmt-apk/main/jungsan6_mgmt_v3.apk",
  "date": "2026-12-21",
- "notes": "v0.97 — 통장 사본 크게 보기 선명하게(원본·2000px), 백업 위치 내 기기/OneDrive/구글 드라이브(폴더 자동), 공유로 받으면 넣을 곳 고르기, A4 내역서 배치"
+ "notes": "v0.98 — 삼성 메시지 단체 문자 '받는 사람이 유효하지 않음' 고침(여러 번호를 쉼표로)"
 }
