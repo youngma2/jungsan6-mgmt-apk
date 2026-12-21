@@ -1,9 +1,9 @@
 {
- "versionCode": 18,
- "versionName": "1.02",
- "size": 1333953,
+ "versionCode": 19,
+ "versionName": "1.03",
+ "size": 1338049,
  "file": "jungsan6_mgmt_v3.apk",
  "url": "https://raw.githubusercontent.com/youngma2/jungsan6-mgmt-apk/main/jungsan6_mgmt_v3.apk",
  "date": "2026-12-21",
- "notes": "v1.02 — 단체 문자 1번(세미콜론) 고정·내역서 빠지면 묻기·실제 문구 시험"
+ "notes": "v1.03 — 문자 방식 시험 [지금 첨부 그대로]·[이걸로], 사진 여러 장 보내는 방식 8~10번"
 }
