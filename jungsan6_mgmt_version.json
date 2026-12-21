@@ -1,9 +1,9 @@
 {
- "versionCode": 21,
- "versionName": "1.05",
+ "versionCode": 22,
+ "versionName": "1.06",
  "size": 1338049,
  "file": "jungsan6_mgmt_v3.apk",
  "url": "https://raw.githubusercontent.com/youngma2/jungsan6-mgmt-apk/main/jungsan6_mgmt_v3.apk",
  "date": "2026-12-21",
- "notes": "v1.05 — 사진 2장 이상 단체 문자: 새 방에 문구+사진 1장씩 차례로"
+ "notes": "v1.06 — 사진 여러 장: 갤러리 '보낼사진'에 저장 후 새 방에서 + 로 붙여 한 번에 전송"
 }
