@@ -1,9 +1,9 @@
 {
- "versionCode": 16,
- "versionName": "1.00",
+ "versionCode": 17,
+ "versionName": "1.01",
  "size": 1333953,
  "file": "jungsan6_mgmt_v3.apk",
  "url": "https://raw.githubusercontent.com/youngma2/jungsan6-mgmt-apk/main/jungsan6_mgmt_v3.apk",
  "date": "2026-12-21",
- "notes": "v1.00 — 문자 방식 시험: 삼성 단체 문자 받는 사람 방식 6가지 중 폰에 맞는 것 골라 쓰기"
+ "notes": "v1.01 — 실제 번호로 단체 문자 시험(인원별)·이상한 번호 표시"
 }
