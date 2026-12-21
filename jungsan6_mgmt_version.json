@@ -1,9 +1,9 @@
 {
- "versionCode": 15,
- "versionName": "0.99",
- "size": 1329857,
+ "versionCode": 16,
+ "versionName": "1.00",
+ "size": 1333953,
  "file": "jungsan6_mgmt_v3.apk",
  "url": "https://raw.githubusercontent.com/youngma2/jungsan6-mgmt-apk/main/jungsan6_mgmt_v3.apk",
  "date": "2026-12-21",
- "notes": "v0.99 — 삼성 단체 문자 '받는 사람이 유효하지 않음' 다시 고침 + 번호 모두 복사하고 문자 앱 열기, 번호 하나씩 보내기 탭(이력·다시 보내기), 계량기 요청 미리보기"
+ "notes": "v1.00 — 문자 방식 시험: 삼성 단체 문자 받는 사람 방식 6가지 중 폰에 맞는 것 골라 쓰기"
 }
