@@ -1,9 +1,9 @@
 {
- "versionCode": 22,
- "versionName": "1.06",
+ "versionCode": 23,
+ "versionName": "1.07",
  "size": 1338049,
  "file": "jungsan6_mgmt_v3.apk",
  "url": "https://raw.githubusercontent.com/youngma2/jungsan6-mgmt-apk/main/jungsan6_mgmt_v3.apk",
  "date": "2026-12-21",
- "notes": "v1.06 — 사진 여러 장: 갤러리 '보낼사진'에 저장 후 새 방에서 + 로 붙여 한 번에 전송"
+ "notes": "v1.07 — 사진 여러 장: 첫 사진은 번호·문구와 함께 자동, 나머지는 + 로"
 }
