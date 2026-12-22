@@ -1,9 +1,9 @@
 {
- "versionCode": 24,
- "versionName": "1.08",
- "size": 1338049,
+ "versionCode": 25,
+ "versionName": "1.09",
+ "size": 1342145,
  "file": "jungsan6_mgmt_v3.apk",
  "url": "https://raw.githubusercontent.com/youngma2/jungsan6-mgmt-apk/main/jungsan6_mgmt_v3.apk",
- "date": "2026-12-22",
- "notes": "v1.08 — 나머지 사진 클립보드에 한 장씩(+갤러리), 보낸 뒤 문구 남음·통장 사본 빠짐 고침"
+ "date": "2026-12-23",
+ "notes": "v1.09 — 공실 비우기·되돌리기, 부관리자, 연락처 앱 기억, 저장 하나로, 좌우로 밀어 탭 넘기기"
 }
