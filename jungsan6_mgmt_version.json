@@ -1,9 +1,9 @@
 {
- "versionCode": 25,
- "versionName": "1.09",
+ "versionCode": 26,
+ "versionName": "1.10",
  "size": 1342145,
  "file": "jungsan6_mgmt_v3.apk",
  "url": "https://raw.githubusercontent.com/youngma2/jungsan6-mgmt-apk/main/jungsan6_mgmt_v3.apk",
  "date": "2026-12-23",
- "notes": "v1.09 — 공실 비우기·되돌리기, 부관리자, 연락처 앱 기억, 저장 하나로, 좌우로 밀어 탭 넘기기"
+ "notes": "v1.10 — 공실 호실은 내역서 상호를 (전 상호)로 + 각주 현재 공실"
 }
