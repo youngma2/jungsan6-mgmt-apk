@@ -1,9 +1,9 @@
 {
- "versionCode": 27,
- "versionName": "1.11",
- "size": 1358591,
+ "versionCode": 28,
+ "versionName": "1.12",
+ "size": 1362687,
  "file": "jungsan6_mgmt_v3.apk",
  "url": "https://raw.githubusercontent.com/youngma2/jungsan6-mgmt-apk/main/jungsan6_mgmt_v3.apk",
  "date": "2026-12-26",
- "notes": "v1.11 — [③ 앱에서 바로 보내기]: 사진 여러 장과 문구를 한 사람씩 차례로 바로 보냄"
+ "notes": "v1.12 — 바로 보내기에서 호실마다 금액 사진(미납액·납부할 금액)을 붙이고 글을 따로 고침"
 }
