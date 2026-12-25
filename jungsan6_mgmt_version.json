@@ -1,9 +1,9 @@
 {
- "versionCode": 26,
- "versionName": "1.10",
- "size": 1342145,
+ "versionCode": 27,
+ "versionName": "1.11",
+ "size": 1358591,
  "file": "jungsan6_mgmt_v3.apk",
  "url": "https://raw.githubusercontent.com/youngma2/jungsan6-mgmt-apk/main/jungsan6_mgmt_v3.apk",
- "date": "2026-12-23",
- "notes": "v1.10 — 공실 호실은 내역서 상호를 (전 상호)로 + 각주 현재 공실"
+ "date": "2026-12-26",
+ "notes": "v1.11 — [③ 앱에서 바로 보내기]: 사진 여러 장과 문구를 한 사람씩 차례로 바로 보냄"
 }
