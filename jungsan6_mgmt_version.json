@@ -1,9 +1,9 @@
 {
- "versionCode": 28,
- "versionName": "1.12",
- "size": 1362687,
+ "versionCode": 29,
+ "versionName": "1.13",
+ "size": 1366783,
  "file": "jungsan6_mgmt_v3.apk",
  "url": "https://raw.githubusercontent.com/youngma2/jungsan6-mgmt-apk/main/jungsan6_mgmt_v3.apk",
- "date": "2026-12-26",
- "notes": "v1.12 — 바로 보내기에서 호실마다 금액 사진(미납액·납부할 금액)을 붙이고 글을 따로 고침"
+ "date": "2026-12-30",
+ "notes": "v1.13 — 여러 호실 쓰시는 분께 공통 문구가 빠지던 것 고침, 폰에만 백업 중이면 안내, 통장 사본 더하기/바꾸기"
 }
